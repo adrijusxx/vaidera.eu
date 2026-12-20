@@ -3,24 +3,27 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Adrijus Vaidalauskis | Operations and software for trucking</title>
-<meta name="description" content="Adrijus Vaidalauskis runs operations and technology for a US trucking carrier and builds the software it runs on. Maker of Alogix TMS, Mudly and the Ritos menė store.">
+<title>Adrijus Vaidalauskis | Operations and engineering in US trucking</title>
+<meta name="description" content="Adrijus (Adrian) Vaidalauskis runs operations and technology at Four Ways Logistics and built the TMS its 134-truck fleet runs on. Node.js, AWS, logistics.">
 <link rel="canonical" href="https://vaidera.eu/">
 <meta property="og:title" content="Adrijus Vaidalauskis">
 <meta property="og:description" content="I run trucking operations, then write the software they run on.">
-<meta property="og:type" content="website">
+<meta property="og:type" content="profile">
 <meta property="og:url" content="https://vaidera.eu/">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Adrijus Vaidalauskis","alternateName":"Adrian Vaidalauskis","url":"https://vaidera.eu/","jobTitle":"Operations & Technology Manager","worksFor":{"@type":"Organization","name":"Four Ways Logistics II Inc"},"knowsAbout":["Transportation management systems","Node.js","Amazon Web Services","Logistics operations"],"sameAs":["https://www.linkedin.com/in/adrijus-vaidalauskis","https://github.com/adrijusxx","https://alogix.info"]}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   :root{
     --sky:#E6ECF1; --ink:#14213D; --steel:#52627A; --line:#C3CFDA;
-    --signal:#D9480F; --lane:#F2B705; --card:#F6F9FB;
+    --signal:#D9480F; --lane:#F2B705; --night:#101A31; --fog:#AEBBCB;
     --f-d:"Bricolage Grotesque",system-ui,sans-serif; --f-b:"IBM Plex Sans",system-ui,sans-serif;
   }
   *{box-sizing:border-box}
-  html{-webkit-text-size-adjust:100%}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
   body{margin:0;background:var(--sky);color:var(--ink);font:400 1.0625rem/1.6 var(--f-b)}
   a{color:inherit}
   a:focus-visible{outline:3px solid var(--signal);outline-offset:3px;border-radius:4px}
@@ -32,46 +35,67 @@
   nav a{text-decoration:none;border-bottom:2px solid transparent;padding-bottom:2px}
   nav a:hover{border-color:var(--signal)}
 
-  .hero{padding:clamp(48px,11vw,132px) 0 clamp(56px,9vw,104px)}
+  .hero{padding:clamp(44px,10vw,120px) 0 clamp(48px,8vw,92px)}
   h1{font:800 clamp(2.5rem,8.2vw,6.1rem)/.96 var(--f-d);letter-spacing:-.035em;margin:0;max-width:16ch}
   h1 span{display:block}
   h1 span + span{color:var(--signal)}
-  .lead{max-width:56ch;margin:36px 0 0;font-size:1.2rem;color:var(--steel)}
-  .lane{height:6px;margin-top:clamp(48px,8vw,88px);background:repeating-linear-gradient(90deg,var(--lane) 0 56px,transparent 56px 96px)}
+  .lead{max-width:60ch;margin:36px 0 0;font-size:1.2rem;color:var(--steel)}
+  .lead b{color:var(--ink);font-weight:600}
+  .lane{height:6px;margin-top:clamp(44px,7vw,80px);background:repeating-linear-gradient(90deg,var(--lane) 0 56px,transparent 56px 96px)}
 
-  section{padding:clamp(48px,8vw,92px) 0}
+  section{padding:clamp(44px,7vw,84px) 0}
   h2{font:700 clamp(1.6rem,3.4vw,2.3rem)/1.1 var(--f-d);letter-spacing:-.02em;margin:0 0 28px}
 
+  /* Alogix: the one dark panel on the page */
+  .case{background:var(--night);color:#F2F5F8;border-radius:28px;padding:clamp(28px,5vw,60px);display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(28px,5vw,64px)}
+  .case h2{color:#fff;font-size:clamp(1.9rem,4.4vw,3rem);line-height:1.02;margin-bottom:20px}
+  .case p{margin:0 0 18px;color:var(--fog);max-width:44ch}
+  .case p strong{color:#fff;font-weight:600}
+  .case .cta{display:inline-block;margin-top:10px;font-weight:600;color:var(--night);background:var(--lane);padding:13px 22px;border-radius:999px;text-decoration:none}
+  .case .cta:hover{background:#ffd23f}
+  .manifest{margin:0;border-top:1px solid rgba(255,255,255,.22)}
+  .manifest div{display:grid;grid-template-columns:112px 1fr;gap:16px;padding:15px 0;border-bottom:1px solid rgba(255,255,255,.22)}
+  .manifest dt{color:var(--fog);font-size:.95rem}
+  .manifest dd{margin:0;font-weight:500}
+  .manifest .result dd{color:var(--lane);font:700 1.3rem/1.2 var(--f-d);letter-spacing:-.01em}
+
   .board{border-top:2px solid var(--ink)}
-  .row{display:grid;grid-template-columns:220px 1fr 120px;gap:12px 32px;align-items:start;padding:26px 0;border-bottom:1px solid var(--line);text-decoration:none}
-  .row h3{font:700 1.45rem/1.15 var(--f-d);letter-spacing:-.015em;margin:0}
-  .row .what{margin:0;color:var(--steel)}
-  .row .what b{color:var(--ink);font-weight:600}
+  .row{display:grid;grid-template-columns:220px 1fr 128px;gap:12px 32px;align-items:start;padding:26px 0;border-bottom:1px solid var(--line);text-decoration:none}
+  .row h3{font:700 1.4rem/1.15 var(--f-d);letter-spacing:-.015em;margin:0}
+  .row p{margin:0;color:var(--steel)}
+  .row p b{color:var(--ink);font-weight:600}
   .row .go{font:600 .95rem var(--f-b);white-space:nowrap;border-bottom:2px solid var(--signal);padding-bottom:1px;align-self:center;justify-self:end}
-  .row:hover h3{color:var(--signal)}
-  .role{display:block;margin-top:6px;font-size:.92rem;color:var(--steel)}
+  a.row:hover h3{color:var(--signal)}
 
-  .about{display:grid;grid-template-columns:1fr 1fr;gap:28px 56px}
-  .about p{margin:0 0 16px;max-width:52ch}
-  .path{list-style:none;margin:0;padding:0;border-left:2px solid var(--ink)}
-  .path li{padding:0 0 18px 22px;position:relative}
-  .path li::before{content:"";position:absolute;left:-7px;top:.5em;width:12px;height:12px;border-radius:50%;background:var(--sky);border:2px solid var(--ink)}
-  .path li:last-child{padding-bottom:0}
-  .path li:last-child::before{background:var(--signal);border-color:var(--signal)}
-  .path b{display:block;font-weight:600}
-  .path span{color:var(--steel);font-size:.97rem}
+  .route{list-style:none;margin:0;padding:0;border-left:2px solid var(--ink);max-width:760px}
+  .route li{display:grid;grid-template-columns:132px 1fr;gap:6px 24px;padding:0 0 26px 26px;position:relative}
+  .route li::before{content:"";position:absolute;left:-7px;top:.5em;width:12px;height:12px;border-radius:50%;background:var(--sky);border:2px solid var(--ink)}
+  .route li.now::before{background:var(--signal);border-color:var(--signal)}
+  .route li:last-child{padding-bottom:0}
+  .route time{color:var(--steel);font-size:.95rem;padding-top:2px}
+  .route b{display:block;font-weight:600}
+  .route span{color:var(--steel);font-size:.98rem}
 
-  footer{border-top:2px solid var(--ink);padding:32px 0 56px;display:flex;justify-content:space-between;gap:16px 32px;flex-wrap:wrap;font-size:.95rem;color:var(--steel)}
-  footer a{color:var(--ink);margin-right:20px}
+  .contact{border-top:2px solid var(--ink);padding:clamp(40px,6vw,72px) 0 64px}
+  .contact h2{font-size:clamp(1.9rem,4.6vw,3.2rem);max-width:18ch;margin-bottom:26px}
+  .links{display:flex;flex-wrap:wrap;gap:12px 14px}
+  .links a{font-weight:600;text-decoration:none;border:2px solid var(--ink);border-radius:999px;padding:11px 20px}
+  .links a:first-child{background:var(--ink);color:var(--sky)}
+  .links a:hover{border-color:var(--signal)}
+  .links a:first-child:hover{background:var(--signal)}
+  .fine{margin:28px 0 0;color:var(--steel);font-size:.92rem}
 
-  @media (max-width:760px){
+  @media (max-width:820px){
+    .case{grid-template-columns:1fr;border-radius:22px}
     .row{grid-template-columns:1fr;gap:8px}
     .row .go{justify-self:start;margin-top:6px}
-    .about{grid-template-columns:1fr}
+    .route li{grid-template-columns:1fr;gap:2px}
+    .manifest div{grid-template-columns:92px 1fr}
     nav{gap:16px}
   }
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
   @media (prefers-reduced-motion:no-preference){
-    .row h3{transition:color .15s}
+    .row h3,.links a,.case .cta{transition:color .15s,background-color .15s,border-color .15s}
     nav a{transition:border-color .15s}
   }
 </style>
@@ -81,67 +105,86 @@
   <header>
     <span class="name">Adrijus Vaidalauskis</span>
     <nav aria-label="Sections">
+      <a href="#alogix">Alogix</a>
       <a href="#work">Work</a>
-      <a href="#path">Background</a>
+      <a href="#route">Route</a>
+      <a href="#contact">Contact</a>
     </nav>
   </header>
 
   <main>
     <div class="hero">
       <h1><span>I run trucking operations.</span><span>Then I write the software they run on.</span></h1>
-      <p class="lead">I am Adrijus, based in Kaunas, Lithuania. By day I am the operations and technology director of a US trucking carrier. The rest of the time I build the tools I wish someone had sold me.</p>
+      <p class="lead">I am Adrijus, most people at work call me Adrian. I manage operations and technology at <b>Four Ways Logistics</b>, a US carrier, and I designed, built and operate the system its <b>134-truck fleet</b> runs on every day.</p>
       <div class="lane" role="presentation"></div>
     </div>
 
+    <section id="alogix" aria-labelledby="alogix-h" style="padding-top:0">
+      <div class="case">
+        <div>
+          <h2 id="alogix-h">One system instead of a stack of subscriptions</h2>
+          <p>Alogix began as an internal tool. Dispatch lived in one product, settlements in another, and the gaps between them were filled by people copying numbers.</p>
+          <p>So I built a transportation management system around how the company actually works. <strong>It now carries the daily operation</strong>, and it is open to other carriers.</p>
+          <a class="cta" href="https://alogix.info">See Alogix</a>
+        </div>
+        <dl class="manifest">
+          <div><dt>Runs</dt><dd>Daily operations for a 134-truck fleet</dd></div>
+          <div><dt>Covers</dt><dd>Load batching, invoicing, factoring, IFTA, driver settlements, recruitment</dd></div>
+          <div><dt>Built with</dt><dd>Node.js, Prisma, AWS, Linux, GitHub Actions, Nginx</dd></div>
+          <div><dt>Wired into</dt><dd>VOIP/SIP, CRM, Telegram, Mattermost</dd></div>
+          <div><dt>Moved</dt><dd>The full stack from Google Cloud to AWS</dd></div>
+          <div class="result"><dt>Result</dt><dd>About $600K a year saved in manual work and third-party software</dd></div>
+        </dl>
+      </div>
+    </section>
+
     <section id="work" aria-labelledby="work-h">
-      <h2 id="work-h">What I have built</h2>
+      <h2 id="work-h">Also built</h2>
       <div class="board">
-        <a class="row" href="https://alogix.info">
-          <h3>Alogix</h3>
-          <p class="what"><b>A transportation management system for trucking carriers.</b> Dispatch, fleet, driver settlements, safety and compliance, maintenance and invoicing in one place. It started as an internal tool and dispatchers, safety and accounting use it around the clock.
-            <span class="role">Design, architecture and code</span></p>
-          <span class="go">alogix.info</span>
-        </a>
+        <div class="row">
+          <h3>Driver recruitment</h3>
+          <p><b>A CDL-A hiring funnel on Meta ads with automated follow-up.</b> Cost per lead dropped by about half on a $6–8K monthly budget.</p>
+          <span></span>
+        </div>
+        <div class="row">
+          <h3>Offshore teams</h3>
+          <p><b>Operations teams in Lithuania and Uzbekistan, started from nothing.</b> Legal setup, hiring, IT, and the office in Kaunas that grew to ten people.</p>
+          <span></span>
+        </div>
         <a class="row" href="https://mudly.lt">
           <h3>Mudly</h3>
-          <p class="what"><b>Drying robes for dogs, sold in Lithuania.</b> A small brand built from scratch: the name, the store, the parcel-locker checkout and the ads.
-            <span class="role">Brand, storefront and marketing</span></p>
+          <p><b>Drying robes for dogs, sold in Lithuania.</b> A small brand built from scratch: the name, the store, the parcel-locker checkout and the ads.</p>
           <span class="go">mudly.lt</span>
         </a>
         <a class="row" href="https://ritosmene.lt">
           <h3>Ritos menė</h3>
-          <p class="what"><b>An online store for Rita's handmade beaded jewellery.</b> Every piece is one of a kind. I look after the storefront, the Omniva and LP Express locker picker and everything behind the checkout.
-            <span class="role">Storefront and operations</span></p>
+          <p><b>An online store for Rita's handmade beaded jewellery.</b> I look after the storefront, the Omniva and LP Express locker picker and everything behind the checkout.</p>
           <span class="go">ritosmene.lt</span>
         </a>
       </div>
     </section>
 
-    <section id="path" aria-labelledby="path-h">
-      <h2 id="path-h">How I got here</h2>
-      <div class="about">
-        <div>
-          <p>I never studied programming. I learned it because the work in front of me kept needing software that did not exist, or cost more than it was worth.</p>
-          <p>That is still how I choose what to build. I start from a job somebody does by hand every day, and I do not call it finished until that person stops opening the spreadsheet.</p>
-        </div>
-        <ul class="path">
-          <li><b>Freight dispatch</b><span>Moving loads for US carriers and learning where the day actually goes.</span></li>
-          <li><b>IT support and lead generation</b><span>Keeping a company's systems running and its recruiting ads filled.</span></li>
-          <li><b>E-commerce</b><span>Small online stores, from product to checkout to delivery.</span></li>
-          <li><b>Operations and technology director</b><span>Running the operation and building Alogix for it.</span></li>
-        </ul>
-      </div>
+    <section id="route" aria-labelledby="route-h">
+      <h2 id="route-h">The route so far</h2>
+      <ol class="route">
+        <li><time>2017 – 2018</time><div><b>Java, Kaunas IT school</b><span>Junior programmer qualification: databases, testing, web interfaces.</span></div></li>
+        <li><time>2019 – 2021</time><div><b>IT support analyst, Store Computer Technology, Dublin</b><span>POS and ERP support for retail chains on Microsoft Dynamics NAV, alongside an advanced Java course at CCT College Dublin.</span></div></li>
+        <li><time>2020 – 2023</time><div><b>Fleet manager, Four Ways Logistics</b><span>Maintenance, urgent repairs, vendors and budget for the fleet.</span></div></li>
+        <li><time>2021 – 2024</time><div><b>Dispatch and breakdown desks</b><span>Loads across 48 states, roadside cases, brokers and drivers, for Four Ways and three other carriers.</span></div></li>
+        <li class="now"><time>2023 – now</time><div><b>Operations and technology manager, Four Ways Logistics</b><span>Running the operation and building Alogix for it.</span></div></li>
+      </ol>
     </section>
   </main>
 
-  <footer>
-    <div>
+  <div class="contact" id="contact">
+    <h2>Got a fleet and a pile of spreadsheets?</h2>
+    <div class="links">
+      <a href="https://www.linkedin.com/in/adrijus-vaidalauskis">Message me on LinkedIn</a>
+      <a href="https://github.com/adrijusxx">GitHub</a>
       <a href="https://alogix.info">Alogix</a>
-      <a href="https://mudly.lt">Mudly</a>
-      <a href="https://ritosmene.lt">Ritos menė</a>
     </div>
-    <div>Kaunas, Lithuania</div>
-  </footer>
+    <p class="fine">Adrijus (Adrian) Vaidalauskis</p>
+  </div>
 </div>
 </body>
 </html>
