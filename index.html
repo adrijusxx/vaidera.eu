@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adrijus Vaidalauskis | Operations and software for trucking</title>
+<meta name="description" content="Adrijus Vaidalauskis runs operations and technology for a US trucking carrier and builds the software it runs on. Maker of Alogix TMS, Mudly and the Ritos menė store.">
+<link rel="canonical" href="https://vaidera.eu/">
+<meta property="og:title" content="Adrijus Vaidalauskis">
+<meta property="og:description" content="I run trucking operations, then write the software they run on.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://vaidera.eu/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --sky:#E6ECF1; --ink:#14213D; --steel:#52627A; --line:#C3CFDA;
+    --signal:#D9480F; --lane:#F2B705; --card:#F6F9FB;
+    --f-d:"Bricolage Grotesque",system-ui,sans-serif; --f-b:"IBM Plex Sans",system-ui,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--sky);color:var(--ink);font:400 1.0625rem/1.6 var(--f-b)}
+  a{color:inherit}
+  a:focus-visible{outline:3px solid var(--signal);outline-offset:3px;border-radius:4px}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 28px}
+
+  header{padding:28px 0;display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap}
+  .name{font:700 1.05rem var(--f-d);letter-spacing:-.01em}
+  nav{display:flex;gap:22px;font-size:.95rem}
+  nav a{text-decoration:none;border-bottom:2px solid transparent;padding-bottom:2px}
+  nav a:hover{border-color:var(--signal)}
+
+  .hero{padding:clamp(48px,11vw,132px) 0 clamp(56px,9vw,104px)}
+  h1{font:800 clamp(2.5rem,8.2vw,6.1rem)/.96 var(--f-d);letter-spacing:-.035em;margin:0;max-width:16ch}
+  h1 span{display:block}
+  h1 span + span{color:var(--signal)}
+  .lead{max-width:56ch;margin:36px 0 0;font-size:1.2rem;color:var(--steel)}
+  .lane{height:6px;margin-top:clamp(48px,8vw,88px);background:repeating-linear-gradient(90deg,var(--lane) 0 56px,transparent 56px 96px)}
+
+  section{padding:clamp(48px,8vw,92px) 0}
+  h2{font:700 clamp(1.6rem,3.4vw,2.3rem)/1.1 var(--f-d);letter-spacing:-.02em;margin:0 0 28px}
+
+  .board{border-top:2px solid var(--ink)}
+  .row{display:grid;grid-template-columns:220px 1fr 120px;gap:12px 32px;align-items:start;padding:26px 0;border-bottom:1px solid var(--line);text-decoration:none}
+  .row h3{font:700 1.45rem/1.15 var(--f-d);letter-spacing:-.015em;margin:0}
+  .row .what{margin:0;color:var(--steel)}
+  .row .what b{color:var(--ink);font-weight:600}
+  .row .go{font:600 .95rem var(--f-b);white-space:nowrap;border-bottom:2px solid var(--signal);padding-bottom:1px;align-self:center;justify-self:end}
+  .row:hover h3{color:var(--signal)}
+  .role{display:block;margin-top:6px;font-size:.92rem;color:var(--steel)}
+
+  .about{display:grid;grid-template-columns:1fr 1fr;gap:28px 56px}
+  .about p{margin:0 0 16px;max-width:52ch}
+  .path{list-style:none;margin:0;padding:0;border-left:2px solid var(--ink)}
+  .path li{padding:0 0 18px 22px;position:relative}
+  .path li::before{content:"";position:absolute;left:-7px;top:.5em;width:12px;height:12px;border-radius:50%;background:var(--sky);border:2px solid var(--ink)}
+  .path li:last-child{padding-bottom:0}
+  .path li:last-child::before{background:var(--signal);border-color:var(--signal)}
+  .path b{display:block;font-weight:600}
+  .path span{color:var(--steel);font-size:.97rem}
+
+  footer{border-top:2px solid var(--ink);padding:32px 0 56px;display:flex;justify-content:space-between;gap:16px 32px;flex-wrap:wrap;font-size:.95rem;color:var(--steel)}
+  footer a{color:var(--ink);margin-right:20px}
+
+  @media (max-width:760px){
+    .row{grid-template-columns:1fr;gap:8px}
+    .row .go{justify-self:start;margin-top:6px}
+    .about{grid-template-columns:1fr}
+    nav{gap:16px}
+  }
+  @media (prefers-reduced-motion:no-preference){
+    .row h3{transition:color .15s}
+    nav a{transition:border-color .15s}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <span class="name">Adrijus Vaidalauskis</span>
+    <nav aria-label="Sections">
+      <a href="#work">Work</a>
+      <a href="#path">Background</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <h1><span>I run trucking operations.</span><span>Then I write the software they run on.</span></h1>
+      <p class="lead">I am Adrijus, based in Kaunas, Lithuania. By day I am the operations and technology director of a US trucking carrier. The rest of the time I build the tools I wish someone had sold me.</p>
+      <div class="lane" role="presentation"></div>
+    </div>
+
+    <section id="work" aria-labelledby="work-h">
+      <h2 id="work-h">What I have built</h2>
+      <div class="board">
+        <a class="row" href="https://alogix.info">
+          <h3>Alogix</h3>
+          <p class="what"><b>A transportation management system for trucking carriers.</b> Dispatch, fleet, driver settlements, safety and compliance, maintenance and invoicing in one place. It started as an internal tool and dispatchers, safety and accounting use it around the clock.
+            <span class="role">Design, architecture and code</span></p>
+          <span class="go">alogix.info</span>
+        </a>
+        <a class="row" href="https://mudly.lt">
+          <h3>Mudly</h3>
+          <p class="what"><b>Drying robes for dogs, sold in Lithuania.</b> A small brand built from scratch: the name, the store, the parcel-locker checkout and the ads.
+            <span class="role">Brand, storefront and marketing</span></p>
+          <span class="go">mudly.lt</span>
+        </a>
+        <a class="row" href="https://ritosmene.lt">
+          <h3>Ritos menė</h3>
+          <p class="what"><b>An online store for Rita's handmade beaded jewellery.</b> Every piece is one of a kind. I look after the storefront, the Omniva and LP Express locker picker and everything behind the checkout.
+            <span class="role">Storefront and operations</span></p>
+          <span class="go">ritosmene.lt</span>
+        </a>
+      </div>
+    </section>
+
+    <section id="path" aria-labelledby="path-h">
+      <h2 id="path-h">How I got here</h2>
+      <div class="about">
+        <div>
+          <p>I never studied programming. I learned it because the work in front of me kept needing software that did not exist, or cost more than it was worth.</p>
+          <p>That is still how I choose what to build. I start from a job somebody does by hand every day, and I do not call it finished until that person stops opening the spreadsheet.</p>
+        </div>
+        <ul class="path">
+          <li><b>Freight dispatch</b><span>Moving loads for US carriers and learning where the day actually goes.</span></li>
+          <li><b>IT support and lead generation</b><span>Keeping a company's systems running and its recruiting ads filled.</span></li>
+          <li><b>E-commerce</b><span>Small online stores, from product to checkout to delivery.</span></li>
+          <li><b>Operations and technology director</b><span>Running the operation and building Alogix for it.</span></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div>
+      <a href="https://alogix.info">Alogix</a>
+      <a href="https://mudly.lt">Mudly</a>
+      <a href="https://ritosmene.lt">Ritos menė</a>
+    </div>
+    <div>Kaunas, Lithuania</div>
+  </footer>
+</div>
+</body>
+</html>
